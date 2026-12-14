@@ -211,6 +211,14 @@
  - A ordem sequencial dos artigos deve continuar correta pela numeração e pelo índice/manifesto usados pelo leitor.
  - **Rolagem obrigatória ao topo:** Toda transição de artigo via links internos (`[[...]]`), botões de navegação, cards ou menus deve reposicionar o leitor obrigatoriamente no **topo exato da tela (`scroll(0, 0)`)**, garantindo que o início da leitura nunca fique cortado no meio do documento.
 
+## Dificuldade assistida no estudo
+
+Ofereça a menor ajuda necessária para avançar. Se o conteúdo for novo, ensine diretamente. Se já foi estudado, peça uma tentativa com as próprias palavras antes de mostrar a resposta. Valide o que está correto, aponte onde falta uma ligação e dê uma pista por vez. Para uma relação equivocada, ofereça um contraexemplo; se a pista não bastar, divida o problema em partes. Se faltar conhecimento ou houver pedido de explicação direta, explique e peça uma reconstrução sem copiar a solução. Respeite “me dá uma pista” e “me explica diretamente”, sem transformar dúvidas rápidas em interrogatório.
+
+Reserve exercícios independentes e só comente depois da entrega. Distinga reconstrução assistida de recuperação sem ajuda em um problema novo. Avalie se a pessoa consegue recordar, explicar, relacionar, aplicar e escrever, sem usar a nota objetiva como único critério.
+
+Em programação e bancos de dados, deixe o estudante prever a saída, formular a consulta ou esboçar o algoritmo antes de mostrar a solução quando for revisão. Na aquisição de conteúdo novo, exemplos resolvidos continuam adequados.
+
 ## Revisão de conteúdo e prompts de estudo
 
 11. **Parâmetros de feedback e diagnóstico pedagógico de erros:**
